@@ -1,0 +1,34 @@
+<?xml version="1.0" standalone="yes"?>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+    <channel>
+        <title>Kapsicum Updates</title>
+        <language>en</language>
+        <!--
+            Add <item> entries here when releasing new versions.
+            Use Sparkle's generate_appcast tool to auto-generate this from your .zip files:
+
+            /path/to/generate_appcast /path/to/your/releases/
+
+            Example item:
+            <item>
+                <title>Version 0.2.0</title>
+                <sparkle:version>2</sparkle:version>
+                <sparkle:shortVersionString>0.2.0</sparkle:shortVersionString>
+                <sparkle:minimumSystemVersion>14.0</sparkle:minimumSystemVersion>
+                <description><![CDATA[
+                    <h2>What's New</h2>
+                    <ul>
+                        <li>Feature description here</li>
+                    </ul>
+                ]]></description>
+                <pubDate>Thu, 06 Mar 2026 12:00:00 +0000</pubDate>
+                <enclosure
+                    url="https://github.com/llk23r/kapsicum-releases/releases/download/v0.2.0/Kapsicum-0.2.0.zip"
+                    type="application/octet-stream"
+                    sparkle:edSignature="BASE64_SIGNATURE_HERE"
+                    length="12345678"
+                />
+            </item>
+        -->
+    </channel>
+</rss>
